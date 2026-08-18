@@ -1,0 +1,12 @@
+Baseado no experimento da página que redireciona os links: 
+------------------------------------------------
+Elemento  |	Localização	  |  Conteúdo/Atributos |
+------------------------------------------------
+<html>	  |  Linha 2	  |  lang="pt-br"
+<head>	  | Linhas 3-8	  |  Metadados e título "Sobre"
+<body>	  | Linhas 10-40  |	 Todo o conteúdo visível
+<h1>	  | Linha 11	  |  "Sobre os Links Redirecionaveis"
+<p> (1º)  |	Linha 14	  |  "Site do Instituto Federal Catarinense - Campus Videira."
+<p> (2º)  |	Linha 29	  |  "Site do MDN Web Docs"
+Imagem 1  |	Linha 19	  |  src="ifc_videira.png" alt="IFC Videira"
+Imagem 2  |	Linha 32	  |  src="mdn.png" alt="MDN Web Docs"
